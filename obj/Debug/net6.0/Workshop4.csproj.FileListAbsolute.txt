@@ -1,0 +1,14 @@
+/Users/nishantthapa/Documents/workshop4/bin/Debug/net6.0/Workshop4
+/Users/nishantthapa/Documents/workshop4/bin/Debug/net6.0/Workshop4.deps.json
+/Users/nishantthapa/Documents/workshop4/bin/Debug/net6.0/Workshop4.runtimeconfig.json
+/Users/nishantthapa/Documents/workshop4/bin/Debug/net6.0/Workshop4.dll
+/Users/nishantthapa/Documents/workshop4/bin/Debug/net6.0/Workshop4.pdb
+/Users/nishantthapa/Documents/workshop4/obj/Debug/net6.0/Workshop4.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nishantthapa/Documents/workshop4/obj/Debug/net6.0/Workshop4.AssemblyInfoInputs.cache
+/Users/nishantthapa/Documents/workshop4/obj/Debug/net6.0/Workshop4.AssemblyInfo.cs
+/Users/nishantthapa/Documents/workshop4/obj/Debug/net6.0/Workshop4.csproj.CoreCompileInputs.cache
+/Users/nishantthapa/Documents/workshop4/obj/Debug/net6.0/Workshop4.dll
+/Users/nishantthapa/Documents/workshop4/obj/Debug/net6.0/refint/Workshop4.dll
+/Users/nishantthapa/Documents/workshop4/obj/Debug/net6.0/Workshop4.pdb
+/Users/nishantthapa/Documents/workshop4/obj/Debug/net6.0/Workshop4.genruntimeconfig.cache
+/Users/nishantthapa/Documents/workshop4/obj/Debug/net6.0/ref/Workshop4.dll
